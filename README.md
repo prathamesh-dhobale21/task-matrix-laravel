@@ -56,7 +56,7 @@ DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=task_matrix
 DB_USERNAME=root
-DB_PASSWORD=root@21
+DB_PASSWORD=
 ```
 
 ### Step 3: Run Migrations
